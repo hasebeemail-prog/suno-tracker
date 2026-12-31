@@ -1168,27 +1168,45 @@
           credits: 190
         },
         {
-          // 2026年12月29日はCloudflare「Verify you are human」確認が通らず中断。
-          // 20回完了した日としては記録しない（done: false / interrupted: true）。
-          day: 29, weekday: "火", done: false, interrupted: true,
-          main: "Cloudflare確認で中断（20回未完了）",
-          note: "Warm-up 3回（Neither 3回）は成立確認、通算4回目はSubmit成立未確認、残りは未実施。Suno表示は「14-day streak」「0/5 tasks」で、次回50クレジットボーナスまであと7日",
-          badge: "中断メモ",
-          screen: { value: "14-day", unit: " streak",
-            sub: "0/5 tasks・次回50クレジットボーナスまであと7日（12月29日はCloudflare確認で中断）" }
+          // 2026年12月29日は午前10:00自動開始がCloudflare確認で中断したが、
+          // ユーザーの再開指示で11:01-11:16に再開し、合計20回完了した。
+          day: 29, weekday: "火", done: true,
+          main: "計20回完了（午前中断→11:01-11:16再開）",
+          note: "午前10:00自動開始はCloudflare確認で中断（Warm-up 3回 neither成立、4回目未確認）。再開して17回実施し合計20回完了。内訳はA 11回、B 6回、neither 3回。15-day streak",
+          badge: "15-day streak",
+          badgeClass: "streak",
+          streakDays: 15,
+          screen: { value: "15-day", unit: " streak",
+            sub: "12月29日完了（午前はCloudflare確認で中断、再開して完了）" },
+          credits: 119
         },
         {
-          // 2026年12月30日10:00自動開始。hsbryで確認ウィンドウなしに開始したが、
-          // Warm-up 1 of 3（A選択）でCloudflare人間確認が繰り返し失敗し停止。
-          // 確定0回／送信未確定1ラウンド／未着手19回で、20回完了とは記録しない。
-          day: 30, weekday: "水", done: false, interrupted: true,
-          main: "Cloudflare確認で中断（確定0回・20回未完了）",
-          note: "10:00自動開始、hsbryで確認ウィンドウなしに開始。Warm-up 1 of 3（A選択）でCloudflare人間確認が繰り返し失敗し停止。確定0回／送信未確定1ラウンド／未着手19回。獲得クレジット確定0。Suno表示は「15-day streak」「Daily progress 0/5」、累計Tasks 481、Credits paid 3,197",
-          badge: "中断メモ",
-          streakDays: 15,
-          credits: 0,
-          screen: { value: "15-day", unit: " streak",
-            sub: "Daily progress 0/5・累計Tasks 481・Credits paid 3,197（12月30日はCloudflare確認で中断、確定0回）" }
+          // 2026年12月30日は午前10:00自動開始がCloudflare確認で中断（確定0回）。
+          // 午後にユーザーの再開指示で13:12-13:30に20回完了した。
+          // 午前の中断時点の表示は「15-day streak」「Daily progress 0/5」、
+          // 累計Tasks 481、Credits paid 3,197だった。
+          day: 30, weekday: "水", done: true,
+          main: "計20回完了（午前中断→13:12-13:30再開）",
+          note: "午前10:00自動開始はCloudflare確認で中断（確定0回）。午後に再開し、Warm-up 3回＋通常17回の計20回完了。内訳はA 7回、B 12回、neither 1回。16-day streak、累計tasks 501",
+          badge: "16-day streak",
+          badgeClass: "streak",
+          streakDays: 16,
+          screen: { value: "16-day", unit: " streak",
+            sub: "累計tasks 501・12月30日完了（午前はCloudflare確認で中断、再開して完了）" },
+          credits: 140
+        },
+        {
+          // 2026年12月31日は朝の声かけに対しユーザーが09:20に開始を依頼し、
+          // 手動開始で09:20-09:41に20回完了した（10:00自動開始は不要だった）。
+          day: 31, weekday: "木", done: true,
+          main: "計20回完了（09:20-09:41手動開始）",
+          note: "朝の声かけに対し09:20に開始を依頼され、手動開始で20回完了（10:00自動開始は不要）。内訳はA 14回、B 6回、neither 0回。17-day streak、累計tasks 521、本日20回",
+          badge: "17-day streak",
+          badgeClass: "streak",
+          streakDays: 17,
+          screen: { value: "17-day", unit: " streak",
+            sub: "累計tasks 521・12月31日完了" },
+          credits: 140
         }
       ];
 
@@ -1324,15 +1342,37 @@
           note: "開始前10:02も終了時10:49も1,211で変化なし。獲得クレジット反映表示なし（AB選曲はCloudflare確認で中断）"
         },
         {
-          checkedAt: "2026年12月29日（前回記録）",
+          checkedAt: "2026年12月29日 完了後",
           songCredits: 1316,
           pendingCredits: 14,
-          note: "+14反映待ち（反映後は1,330見込み）"
+          note: "選曲119クレジット（開始前1,211→完了後1,316＋反映待ち14、反映後は1,330見込み）"
         },
         {
           checkedAt: "2026年12月30日 10:15",
           songCredits: 410,
-          note: "開始前も10:15 JSTも410。前回記録1,316＋反映待ち14から減少しているが、理由は未確認。12月30日の選曲は確定0回のため、この減少を選曲によるものとは記録しません"
+          note: "開始前も10:15 JSTも410。前回記録1,316＋反映待ち14から減少しているが、理由は未確認。この減少は12月30日午前の時点で確認されたもので、同日午後の選曲完了とは別です"
+        },
+        {
+          checkedAt: "2026年12月30日 完了後",
+          songCredits: 543,
+          pendingCredits: 7,
+          note: "選曲140クレジット（開始前410→完了後543＋反映待ち7、反映後は550見込み）"
+        },
+        {
+          checkedAt: "2026年12月31日 開始前",
+          songCredits: 550,
+          note: "AB選曲開始前（前日の反映待ち7クレジットは反映済み）"
+        },
+        {
+          checkedAt: "2026年12月31日 終了時",
+          songCredits: 683,
+          pendingCredits: 7,
+          note: "選曲140クレジット（550→683＋反映待ち7、反映後は690見込み）"
+        },
+        {
+          checkedAt: "2026年12月31日 10:01",
+          songCredits: 690,
+          note: "反映待ち表示なし（683＋反映待ち7が反映済み）"
         }
       ];
 
@@ -1890,6 +1930,53 @@
           }
         },
         {
+          // 2026年12月29日完了後のスナップショット。プロフィール表示は
+          // 総再生約3.6K・総いいね52・フォロワー7・17曲。全17曲合計は
+          // 3,609再生／52いいね。「冬の河」はこの時点ではHookなし。
+          checkedAt: "2026年12月29日 11:16ごろ（完了後）",
+          checkedDate: "2026-12-29",
+          profile: { songs: 17, plays: "3.6K", playsApprox: 3600, likes: 52, followers: 7 },
+          comments: { "tokubetsu-ni-narette": 1 },
+          plays: {
+            "rx-tamashii": 236,
+            "simulated-horizon": 40,
+            "fuyu-no-kawa": 45,
+            "watashi-no-sekai": 83,
+            "urbanlife-v61-remix": 79,
+            "ano-hi-no-kioku-to-v61-remix": 32,
+            "ti-sento": 62,
+            "i-lived-my-way": 805,
+            "tooi-aosa-no-mukou": 50,
+            "yokosuka-days": 547,
+            "ano-hi-no-kioku-to": 556,
+            "born-to-fade": 56,
+            "tsuuchi-no-shimobe": 32,
+            "mae-e-susume": 157,
+            "dareka-no": 308,
+            "tokubetsu-ni-narette": 129,
+            "urbanlife": 392
+          },
+          likes: {
+            "rx-tamashii": 3,
+            "simulated-horizon": 2,
+            "fuyu-no-kawa": 2,
+            "watashi-no-sekai": 3,
+            "urbanlife-v61-remix": 2,
+            "ano-hi-no-kioku-to-v61-remix": 4,
+            "ti-sento": 2,
+            "i-lived-my-way": 6,
+            "tooi-aosa-no-mukou": 2,
+            "yokosuka-days": 4,
+            "ano-hi-no-kioku-to": 4,
+            "born-to-fade": 2,
+            "tsuuchi-no-shimobe": 2,
+            "mae-e-susume": 3,
+            "dareka-no": 4,
+            "tokubetsu-ni-narette": 3,
+            "urbanlife": 4
+          }
+        },
+        {
           // プロフィール表示は総再生約3.8K・総いいね54・フォロワー8・17曲。
           // 全17曲の再生合計は3,813回、いいね合計も54。新曲なし。
           // コメントは「特別になれって」1件、他16曲は0件。
@@ -1927,6 +2014,108 @@
             "simulated-horizon": 2,
             "fuyu-no-kawa": 2,
             "watashi-no-sekai": 3,
+            "urbanlife-v61-remix": 2,
+            "ano-hi-no-kioku-to-v61-remix": 4,
+            "ti-sento": 2,
+            "i-lived-my-way": 6,
+            "tooi-aosa-no-mukou": 2,
+            "yokosuka-days": 4,
+            "ano-hi-no-kioku-to": 4,
+            "born-to-fade": 2,
+            "tsuuchi-no-shimobe": 2,
+            "mae-e-susume": 4,
+            "dareka-no": 4,
+            "tokubetsu-ni-narette": 3,
+            "urbanlife": 5
+          }
+        },
+        {
+          // 2026年12月30日完了後（13:30ごろ）のスナップショット。
+          // プロフィール表示は総再生約3.8K・総いいね54・フォロワー8・17曲。
+          // 全17曲合計は3,828再生／54いいね。「冬の河」Hook投稿前の
+          // ベースライン（同日13:34）は「冬の河」45回・いいね2、対照
+          // 「Simulated Horizon」45回・いいね2、「前へ進め」347回・いいね4、
+          // Hook総数12件で、Hookは同日夜（22:54に報告）に投稿された。
+          checkedAt: "2026年12月30日 13:30ごろ（完了後）",
+          checkedDate: "2026-12-30",
+          profile: { songs: 17, plays: "3.8K", playsApprox: 3800, likes: 54, followers: 8 },
+          comments: { "tokubetsu-ni-narette": 1 },
+          plays: {
+            "rx-tamashii": 236,
+            "simulated-horizon": 45,
+            "fuyu-no-kawa": 45,
+            "watashi-no-sekai": 85,
+            "urbanlife-v61-remix": 79,
+            "ano-hi-no-kioku-to-v61-remix": 32,
+            "ti-sento": 64,
+            "i-lived-my-way": 808,
+            "tooi-aosa-no-mukou": 50,
+            "yokosuka-days": 550,
+            "ano-hi-no-kioku-to": 559,
+            "born-to-fade": 56,
+            "tsuuchi-no-shimobe": 32,
+            "mae-e-susume": 347,
+            "dareka-no": 312,
+            "tokubetsu-ni-narette": 132,
+            "urbanlife": 396
+          },
+          likes: {
+            "rx-tamashii": 3,
+            "simulated-horizon": 2,
+            "fuyu-no-kawa": 2,
+            "watashi-no-sekai": 3,
+            "urbanlife-v61-remix": 2,
+            "ano-hi-no-kioku-to-v61-remix": 4,
+            "ti-sento": 2,
+            "i-lived-my-way": 6,
+            "tooi-aosa-no-mukou": 2,
+            "yokosuka-days": 4,
+            "ano-hi-no-kioku-to": 4,
+            "born-to-fade": 2,
+            "tsuuchi-no-shimobe": 2,
+            "mae-e-susume": 4,
+            "dareka-no": 4,
+            "tokubetsu-ni-narette": 3,
+            "urbanlife": 5
+          }
+        },
+        {
+          // 2026年12月31日10:01確認。プロフィール表示は総再生3.9K（概数）・
+          // 総いいね56・フォロワー8・17曲。全17曲合計は3,936再生／56いいね
+          // （前回12月30日午後比 +108再生／+2いいね）。コメントは
+          // 「特別になれって」1件、他16曲は0件。
+          checkedAt: "2026年12月31日 10:01",
+          checkedDate: "2026-12-31",
+          profile: { songs: 17, plays: "3.9K", playsApprox: 3900, likes: 56, followers: 8 },
+          comments: { "tokubetsu-ni-narette": 1 },
+          deltaNote: "増分の要点（前回12月30日午後比、相関であり因果は断定しません）：" +
+            "「冬の河」は曲+44回／Hook44回（初回）、「前へ進め」は曲+33回／Hook+33回、" +
+            "「I Lived My Way」は曲+6回／新Hook+6回、「わたしの世界」は曲+7回／Hook+1回、" +
+            "「RX魂」は曲+18回／Hook2件合計+4回、対照「Simulated Horizon」は横ばい45回・いいね2です。",
+          plays: {
+            "rx-tamashii": 254,
+            "simulated-horizon": 45,
+            "fuyu-no-kawa": 89,
+            "watashi-no-sekai": 92,
+            "urbanlife-v61-remix": 79,
+            "ano-hi-no-kioku-to-v61-remix": 32,
+            "ti-sento": 64,
+            "i-lived-my-way": 814,
+            "tooi-aosa-no-mukou": 50,
+            "yokosuka-days": 550,
+            "ano-hi-no-kioku-to": 559,
+            "born-to-fade": 56,
+            "tsuuchi-no-shimobe": 32,
+            "mae-e-susume": 380,
+            "dareka-no": 312,
+            "tokubetsu-ni-narette": 132,
+            "urbanlife": 396
+          },
+          likes: {
+            "rx-tamashii": 3,
+            "simulated-horizon": 2,
+            "fuyu-no-kawa": 3,
+            "watashi-no-sekai": 4,
             "urbanlife-v61-remix": 2,
             "ano-hi-no-kioku-to-v61-remix": 4,
             "ti-sento": 2,
@@ -2243,6 +2432,44 @@
           }
         },
         {
+          // 2026年12月29日完了後の確認。全12件合計2,638再生／39いいね。
+          checkedAt: "2026年12月29日 完了後",
+          checkedDate: "2026-12-29",
+          source: "プロフィールのHooks一覧（全12件）",
+          hooks: {
+            "mae-e-susume": { plays: 87, likes: 1, videoType: "mixed",
+              videoDetail: "混合映像（実写＋生成AIのCG）",
+              postedDate: "2026-12-28", postedNote: "深夜",
+              segment: { group: "verse1-a-chorus-70" } },
+            "rx-tamashii": [
+              { label: "旧フル版", plays: 24, likes: 1, videoType: "mixed",
+                videoDetail: "実写（メーター・排気煙・ライト・ドラレコ）＋生成CG（ロータリー透視）",
+                postedDate: "2026-12-25", postedNote: "23:51ごろ",
+                segment: { group: "full" } },
+              { label: "新Hook・125秒版", plays: 150, likes: 3, videoType: "mixed",
+                videoDetail: "実写（メーター・排気煙・ライト・ドラレコ）＋生成CG（ロータリー透視）",
+                postedDate: "2026-12-27", postedNote: "00:26ごろ再投稿",
+                segment: { group: "chorus-verse2-125" } }
+            ],
+            "watashi-no-sekai": { plays: 27, likes: 1, videoType: "ai", videoDetail: "生成AIのCG", postedDate: "2026-12-19" },
+            "ti-sento": { plays: 22, likes: 1, videoType: "ai", videoDetail: "生成AIのCG", postedDate: "2026-12-19" },
+            "i-lived-my-way": [
+              { label: "旧Hook", plays: 241, likes: 5, videoType: "ai",
+                videoDetail: "生成AIのCG", postedDate: "2026-12-12",
+                segment: { group: "a-b-chorus" } },
+              { label: "新Hook", plays: 474, likes: 5, videoType: "ai",
+                videoDetail: "生成AIのCG", postedDate: "2026-12-25",
+                postedNote: "00:13ごろ", segment: { group: "intro-a-b-chorus" } }
+            ],
+            "yokosuka-days": { plays: 491, likes: 4, videoType: "dashcam", videoDetail: "ドラレコ映像", postedDate: "2026-12-19", postedNote: "朝" },
+            "ano-hi-no-kioku-to": { plays: 511, likes: 6, videoType: "dashcam", videoDetail: "ドラレコ映像", postedDate: "2026-12-03" },
+            "dareka-no": { plays: 263, likes: 6, videoType: "ai", videoDetail: "生成AIのCG", postedDate: "2026-12-06" },
+            "tokubetsu-ni-narette": { plays: 60, likes: 2, videoType: "ai", videoDetail: "生成AIのCG", postedDate: "2026-12-09" },
+            "urbanlife": { plays: 288, likes: 4, videoType: "live",
+              videoDetail: "電車の車窓映像と新宿の街ブラ映像", postedDate: "2026-12-06" }
+          }
+        },
+        {
           // 新しいHookなし、全12件のまま。
           // 前回記録（「前へ進め」Hook87回）との比較では262回で+175回。
           // 自動表示の増減は12月29日確認（78回）との比較になる。
@@ -2281,6 +2508,90 @@
             "urbanlife": { plays: 292, likes: 4, videoType: "live",
               videoDetail: "電車の車窓映像と新宿の街ブラ映像", postedDate: "2026-12-06" }
           }
+        },
+        {
+          // 2026年12月30日完了後（13:30ごろ）の確認。全12件合計2,852再生／
+          // 41いいね。「冬の河」Hookは同日夜に投稿され、投稿前ベースライン
+          // （13:34）はHook総数12件だった。
+          checkedAt: "2026年12月30日 13:30ごろ（完了後）",
+          checkedDate: "2026-12-30",
+          source: "プロフィールのHooks一覧（全12件）",
+          hooks: {
+            "mae-e-susume": { plays: 277, likes: 3, videoType: "mixed",
+              videoDetail: "混合映像（実写＋生成AIのCG）",
+              postedDate: "2026-12-28", postedNote: "深夜",
+              segment: { group: "verse1-a-chorus-70" } },
+            "rx-tamashii": [
+              { label: "旧フル版", plays: 24, likes: 1, videoType: "mixed",
+                videoDetail: "実写（メーター・排気煙・ライト・ドラレコ）＋生成CG（ロータリー透視）",
+                postedDate: "2026-12-25", postedNote: "23:51ごろ",
+                segment: { group: "full" } },
+              { label: "新Hook・125秒版", plays: 150, likes: 3, videoType: "mixed",
+                videoDetail: "実写（メーター・排気煙・ライト・ドラレコ）＋生成CG（ロータリー透視）",
+                postedDate: "2026-12-27", postedNote: "00:26ごろ再投稿",
+                segment: { group: "chorus-verse2-125" } }
+            ],
+            "watashi-no-sekai": { plays: 29, likes: 1, videoType: "ai", videoDetail: "生成AIのCG", postedDate: "2026-12-19" },
+            "ti-sento": { plays: 24, likes: 1, videoType: "ai", videoDetail: "生成AIのCG", postedDate: "2026-12-19" },
+            "i-lived-my-way": [
+              { label: "旧Hook", plays: 243, likes: 5, videoType: "ai",
+                videoDetail: "生成AIのCG", postedDate: "2026-12-12",
+                segment: { group: "a-b-chorus" } },
+              { label: "新Hook", plays: 475, likes: 5, videoType: "ai",
+                videoDetail: "生成AIのCG", postedDate: "2026-12-25",
+                postedNote: "00:13ごろ", segment: { group: "intro-a-b-chorus" } }
+            ],
+            "yokosuka-days": { plays: 494, likes: 4, videoType: "dashcam", videoDetail: "ドラレコ映像", postedDate: "2026-12-19", postedNote: "朝" },
+            "ano-hi-no-kioku-to": { plays: 514, likes: 6, videoType: "dashcam", videoDetail: "ドラレコ映像", postedDate: "2026-12-03" },
+            "dareka-no": { plays: 267, likes: 6, videoType: "ai", videoDetail: "生成AIのCG", postedDate: "2026-12-06" },
+            "tokubetsu-ni-narette": { plays: 63, likes: 2, videoType: "ai", videoDetail: "生成AIのCG", postedDate: "2026-12-09" },
+            "urbanlife": { plays: 292, likes: 4, videoType: "live",
+              videoDetail: "電車の車窓映像と新宿の街ブラ映像", postedDate: "2026-12-06" }
+          }
+        },
+        {
+          // 2026年12月31日10:01確認。「冬の河」Hook（2026年12月30日夜投稿、
+          // 1分40秒、Aメロからサビまで、全編生成CG）が13件目として加わり、
+          // 全13件合計2,940再生／43いいね。
+          checkedAt: "2026年12月31日 10:01",
+          checkedDate: "2026-12-31",
+          source: "プロフィールのHooks一覧（全13件）",
+          hooks: {
+            "fuyu-no-kawa": { plays: 44, likes: 2, videoType: "ai",
+              videoDetail: "全編生成CG",
+              postedDate: "2026-12-30", postedNote: "夜（22:54に報告）",
+              segment: { group: "verse1-a-chorus-100" } },
+            "mae-e-susume": { plays: 310, likes: 3, videoType: "mixed",
+              videoDetail: "混合映像（実写＋生成AIのCG）",
+              postedDate: "2026-12-28", postedNote: "深夜",
+              segment: { group: "verse1-a-chorus-70" } },
+            "rx-tamashii": [
+              { label: "旧フル版", plays: 26, likes: 1, videoType: "mixed",
+                videoDetail: "実写（メーター・排気煙・ライト・ドラレコ）＋生成CG（ロータリー透視）",
+                postedDate: "2026-12-25", postedNote: "23:51ごろ",
+                segment: { group: "full" } },
+              { label: "新Hook・125秒版", plays: 152, likes: 3, videoType: "mixed",
+                videoDetail: "実写（メーター・排気煙・ライト・ドラレコ）＋生成CG（ロータリー透視）",
+                postedDate: "2026-12-27", postedNote: "00:26ごろ再投稿",
+                segment: { group: "chorus-verse2-125" } }
+            ],
+            "watashi-no-sekai": { plays: 30, likes: 1, videoType: "ai", videoDetail: "生成AIのCG", postedDate: "2026-12-19" },
+            "ti-sento": { plays: 24, likes: 1, videoType: "ai", videoDetail: "生成AIのCG", postedDate: "2026-12-19" },
+            "i-lived-my-way": [
+              { label: "旧Hook", plays: 243, likes: 5, videoType: "ai",
+                videoDetail: "生成AIのCG", postedDate: "2026-12-12",
+                segment: { group: "a-b-chorus" } },
+              { label: "新Hook", plays: 481, likes: 5, videoType: "ai",
+                videoDetail: "生成AIのCG", postedDate: "2026-12-25",
+                postedNote: "00:13ごろ", segment: { group: "intro-a-b-chorus" } }
+            ],
+            "yokosuka-days": { plays: 494, likes: 4, videoType: "dashcam", videoDetail: "ドラレコ映像", postedDate: "2026-12-19", postedNote: "朝" },
+            "ano-hi-no-kioku-to": { plays: 514, likes: 6, videoType: "dashcam", videoDetail: "ドラレコ映像", postedDate: "2026-12-03" },
+            "dareka-no": { plays: 267, likes: 6, videoType: "ai", videoDetail: "生成AIのCG", postedDate: "2026-12-06" },
+            "tokubetsu-ni-narette": { plays: 63, likes: 2, videoType: "ai", videoDetail: "生成AIのCG", postedDate: "2026-12-09" },
+            "urbanlife": { plays: 292, likes: 4, videoType: "live",
+              videoDetail: "電車の車窓映像と新宿の街ブラ映像", postedDate: "2026-12-06" }
+          }
         }
       ];
 
@@ -2308,6 +2619,7 @@
         { key: "b-chorus", label: "Bメロからサビ", durationLabel: "約50秒", durationSec: 50 },
         { key: "verse1", label: "1番フル", durationLabel: "約1分10秒", durationSec: 70 },
         { key: "verse1-a-chorus-70", label: "1番Aメロ→1番サビ", durationLabel: "約70秒", durationSec: 70 },
+        { key: "verse1-a-chorus-100", label: "Aメロ→サビ", durationLabel: "1分40秒", durationSec: 100 },
         { key: "a-b-chorus", label: "A+B+サビ", durationLabel: "1分12秒", durationSec: 72 },
         { key: "intro-a-b-chorus", label: "イントロ途中+A+B+サビ", durationLabel: "1分56秒", durationSec: 116 },
         { key: "chorus-verse2-125", label: "1番サビ→2番A→B→サビ半分", durationLabel: "125秒", durationSec: 125 },
@@ -2322,6 +2634,8 @@
         "urbanlife": { group: "b-chorus" },
         "dareka-no": { group: "verse1" },
         "yokosuka-days": { group: "verse2" },
+        "fuyu-no-kawa": { group: "verse1-a-chorus-100",
+          note: "2026年12月30日夜投稿（22:54に報告）。全編生成CG。投稿前ベースライン（12月30日13:34）は曲45回・いいね2、対照「Simulated Horizon」45回・いいね2、Hook総数12件" },
         "mae-e-susume": { group: "verse1-a-chorus-70",
           note: "2026年12月28日深夜投稿。混合映像（実写＋生成AIのCG）。12月29日01:41確認時はHook 0回・いいね0、曲70回" },
         "rx-tamashii": { group: "chorus-verse2-125",
@@ -2388,7 +2702,8 @@
           hookLabel: "新Hook・125秒版", windowDays: 14 },
         { songId: "rx-tamashii", label: "RX魂旧フル版Hook",
           hookLabel: "旧フル版", windowDays: 14 },
-        { songId: "mae-e-susume", label: "前へ進めHook", windowDays: 14 }
+        { songId: "mae-e-susume", label: "前へ進めHook", windowDays: 14 },
+        { songId: "fuyu-no-kawa", label: "冬の河Hook", windowDays: 14 }
       ];
 
       // YouTubeチャンネルの記録。2026年12月26日から、Sunoのスナップショットと
@@ -2419,6 +2734,9 @@
         { id: "yt-i-lived-my-way", title: "I Lived My Way",
           songId: "i-lived-my-way", kind: "video" },
         { id: "yt-ti-sento", title: "TI SENTO", songId: "ti-sento", kind: "video" },
+        // 2026年12月31日確認で動画タブに含まれていた通常動画。
+        { id: "yt-watashi-no-sekai", title: "わたしの世界",
+          songId: "watashi-no-sekai", kind: "video" },
         { id: "yt-short-99", title: "ショート（曲名未確認）", songId: null, kind: "short" },
         { id: "yt-short-rx-tamashii", title: "RX魂 #music（ショート）",
           songId: "rx-tamashii", kind: "short" },
@@ -2577,11 +2895,53 @@
             "yt-short-rx-tamashii": 44,
             "yt-short-i-lived-my-way": 19
           }
+        },
+        {
+          // 2026年12月31日10:04確認（動画・ショートタブ直接確認）。
+          // 登録者2人・動画12本。ショート3本合計166回（前回から+1回）。
+          // 通常9本合計572回だが、前回記録の通常9本（「特別になれって」
+          // 83回を含む合計597回）と構成が異なり、「特別になれって」の
+          // 通常動画は今回の動画タブに無く、「わたしの世界」38回が含まれ、
+          // 「冬の河」は22回→21回と1回減って見える。構成の食い違いのため
+          // 通常合計の増分は確定値として表示せず未検証として扱い、個別の
+          // 対応が取れる8本の増分は参考として示す。過去のスナップショットは
+          // 書き換えない。
+          checkedAt: "2026年12月31日 10:04",
+          checkedDate: "2026-12-31",
+          subscribers: 2,
+          videoCount: 12,
+          regularCount: 9,
+          shortCount: 3,
+          regularTotal: 572,
+          shortTotal: 166,
+          regularCompositionUnverified: true,
+          plays: {
+            "yt-rx-tamashii": 304,
+            "yt-ano-hi-no-kioku-to": 62,
+            "yt-urbanlife": 55,
+            "yt-yokosuka-days-mv-short": 38,
+            "yt-watashi-no-sekai": 38,
+            "yt-fuyu-no-kawa": 21,
+            "yt-ti-sento": 22,
+            "yt-dareka-no": 17,
+            "yt-i-lived-my-way": 15,
+            "yt-short-yokosuka-days": 102,
+            "yt-short-rx-tamashii": 44,
+            "yt-short-i-lived-my-way": 20
+          }
         }
       ];
 
       // ベル通知の新しいもの。確認のたびに、この一覧を新しいものへ差し替える。
       var NOTIFICATIONS = [
+        // 2026年12月31日10:04確認（既読・削除・リンク操作なし）。
+        // Today 3件に続けて、Yesterday 3件（piano_beat21さんのいいね）を残す。
+        { date: "12月31日確認", time: "約2時間前",
+          text: "AIzumeさんとカノンさんがいいねしました（対象表示なし。既読・削除・リンク操作はしていません）" },
+        { date: "12月31日確認", time: "約7時間前",
+          text: "༄ᴹᴱᵞʀɪɴ࿐さんが曲『わたしの世界』にいいねしました（既読・削除・リンク操作はしていません）" },
+        { date: "12月31日確認", time: "約10時間前",
+          text: "RandoPengu: Catさんが曲『冬の河』にいいねしました（既読・削除・リンク操作はしていません）" },
         { date: "12月30日", time: "09:13",
           text: "piano_beat21さんがUrbanLifeにいいねしました（既読・削除はしていません）" },
         { date: "12月30日", time: "09:13",
@@ -2620,12 +2980,13 @@
           ? latestDay.streakDays
           : (latest && latest.streakDays ? latest.streakDays : null);
         heroTitle.appendChild(document.createTextNode(
-          streakDays ? streakDays + "日連続 " : doneCount + "日目 "));
+          streakDays ? streakDays + "-day streak " : doneCount + "日目 "));
         heroTitle.appendChild(el("span", "of", "継続中"));
         document.getElementById("hero-sub").textContent =
-          "12月" + DAYS[0].day + "日開始の継続記録です。" +
+          "トラッカー記録は12月" + DAYS[0].day + "日〜" +
+          DAYS[DAYS.length - 1].day + "日の" + doneCount + "日間です。" +
           (latestDay && latestDay.screen
-            ? "最新は" + latestDay.screen.value + latestDay.screen.unit + "で、" + latestDay.screen.sub + "です。"
+            ? "Suno表示の最新は" + latestDay.screen.value + latestDay.screen.unit + "で、" + latestDay.screen.sub + "です。"
             : "");
 
         // セグメント＋日付ラベル
@@ -3383,6 +3744,8 @@
               "フル約3分の旧フル版を投稿し、2026年12月27日00:26ごろに" +
               "125秒版を再投稿しました。「前へ進め」は2026年12月28日深夜に" +
               "Hookを投稿して、全12件になりました（混合映像）。" +
+              "「冬の河」は2026年12月30日夜にHookを投稿し、全13件になりました" +
+              "（全編生成CG、Aメロからサビまで1分40秒）。" +
               "Hookの投稿日は画面に表示されないため申告値で記録しています。" +
               "2026年12月30日に初期Hook 8件の投稿日を教えてもらい、全12件の" +
               "投稿日がそろいました：「あの日の記憶と」2026年12月3日（曲公開と同日）、" +
@@ -3395,7 +3758,8 @@
               "1番フル約1分10秒・A+B+サビ1分12秒（I Lived My Way旧Hook）・" +
               "イントロ途中+A+B+サビ1分56秒（同・新Hook）・" +
               "1番サビ→2番A→B→サビ半分125秒（RX魂125秒版）・" +
-              "1番Aメロ→1番サビ約70秒（前へ進め、混合映像）・2番だけ・" +
+              "1番Aメロ→1番サビ約70秒（前へ進め、混合映像）・" +
+              "Aメロ→サビ1分40秒（冬の河、全編生成CG）・2番だけ・" +
               "フルバージョン約3分（RX魂旧フル版、混合映像）に分かれています。"));
 
             var compare = el("div", "hook-compare");
@@ -3765,6 +4129,33 @@
               "歌が始まるまでのイントロに特徴的な楽器など強いフックを置くかを、" +
               "区間選びの判定材料として見ていきます。"));
             box.appendChild(dec30OpeningHypothesis);
+
+            // 検証メモ（2026年12月31日・冬の河Hook初回／前へ進め継続）
+            var dec31Memo = el("div", "hook-hypothesis");
+            dec31Memo.appendChild(el("p", "hypothesis-label",
+              "検証メモ（2026年12月31日・冬の河Hook初回／前へ進め）"));
+            dec31Memo.appendChild(el("p", "",
+              "「冬の河」はHook投稿翌朝に曲45回→89回（+44回）・Hook44回と、" +
+              "曲の増分とHook再生が一致した。「前へ進め」も曲+33回／Hook+33回。" +
+              "相関として記録し、因果は断定しない"));
+            dec31Memo.appendChild(el("p", "hypothesis-note",
+              "2026年12月31日10:01確認。プロフィールは総再生3.9K（概数表示）・" +
+              "総いいね56・フォロワー8人・17曲、全17曲合計3,936再生／56いいね" +
+              "（前回12月30日午後比 +108再生／+2いいね）、Hookは全13件合計" +
+              "2,940再生／43いいねです。「冬の河」Hookは12月30日夜に投稿" +
+              "（22:54に報告、1分40秒、Aメロからサビまで、全編生成CG）され、" +
+              "投稿前ベースライン（12月30日13:34）は曲45回・いいね2、対照" +
+              "「Simulated Horizon」45回・いいね2、「前へ進め」347回・いいね4、" +
+              "Hook総数12件でした。12月31日には「冬の河」曲89回・いいね3、" +
+              "Hook44回・いいね2で、対照は45回・いいね2のまま横ばいです。"));
+            dec31Memo.appendChild(el("p", "hypothesis-note",
+              "他の増分は「前へ進め」曲380回・Hook310回（どちらも+33回）、" +
+              "「I Lived My Way」曲814回（+6回）・新Hook481回（+6回）、" +
+              "「わたしの世界」曲92回（+7回）・Hook30回（+1回）、「RX魂」曲254回" +
+              "（+18回）・Hook2件合計178回（+4回）です。曲とHookの増分が一致する" +
+              "形はHook露出の仮説とは一致しますが、投稿時期・区間・長さ・映像タイプ" +
+              "などと重なるため、どの要素が効いたかや因果はまだ切り分けられません。"));
+            box.appendChild(dec31Memo);
 
             box.appendChild(el("h4", "hook-subhead", "映像タイプ別の比較"));
             box.appendChild(el("p", "caution",
@@ -4422,7 +4813,7 @@
               "Hook再生が曲再生に迫る曲もあります。予測とは矛盾しませんが、" +
               "Hookありの曲はリリースからの日数も長めで、初期Hookは投稿直後の" +
               "数値が残っていないため、全体としては「Hookを付けた後に跳ねた」のか" +
-              "まだ切り分けられません（投稿日自体は全12件そろいました）。" +
+              "まだ切り分けられません（投稿日自体は全13件そろいました）。" +
               "ただし「あの日の記憶と」「Yokosuka days」は、上の" +
               "「投稿から約2週間だけ自動露出される」という仮説と一致し、" +
               "2026年12月25日の「I Lived My Way」新Hookは、投稿約8時間半で" +
@@ -4997,7 +5388,9 @@
               return "YouTube前回から" + signedLabel(diff) + "回" +
                 (days > 1 || diff !== 0
                   ? "（1日あたり" + signedLabel(Math.round(diff / days * 10) / 10) + "回）"
-                  : "");
+                  : "") +
+                (latestYt.regularCompositionUnverified && video.kind === "video"
+                  ? "（参考）" : "");
             }
             function sunoDeltaText(video) {
               if (!video.songId || !prevSunoSnap) return null;
@@ -5081,7 +5474,14 @@
                     ? "通常動画はタイトルと数値の対応に前回記録と食い違い（減少に" +
                       "見える値）があるため個別値は未検証で、確定値として上書きせず" +
                       "12月28日確認値を据え置いて表示します。"
-                    : ytRegularCount > videos.length || ytShortCount > shorts.length
+                    : latestYt.regularCompositionUnverified
+                      ? "通常動画は前回記録（「特別になれって」83回を含む9本・合計597回）と" +
+                        "構成が異なり、今回の動画タブには「特別になれって」の通常動画が無く、" +
+                        "「わたしの世界」38回が含まれ、「冬の河」は22回→21回と1回減って" +
+                        "見えます。そのため通常合計" + fmt(ytVideoTotal) + "回の増分は" +
+                        "確定値として表示せず未検証として扱い、個別の対応が取れる8本の" +
+                        "増分は参考として示します。"
+                      : ytRegularCount > videos.length || ytShortCount > shorts.length
                       ? "今回は通常合計とショート合計、および通常" + videos.length +
                         "本の内訳を確認し、残りは合計のみで内訳未確認です。"
                       : "")
@@ -5094,7 +5494,9 @@
               totals.appendChild(item);
             }
             totalItem("YouTube通常" + ytRegularCount + "本" +
-              (latestYt.regularUnverified
+              (latestYt.regularCompositionUnverified
+                ? "（構成の食い違いのため増分は未検証）"
+                : latestYt.regularUnverified
                 ? "（12月28日確認値・据え置き）"
                 : prevVideoTotal != null
                   ? "（前回から" + signedLabel(ytVideoTotal - prevVideoTotal) + "回）" : ""),
@@ -5284,7 +5686,10 @@
                 row.appendChild(el("span", "hook-type-name", kindInfo[1]));
                 row.appendChild(el("span", "classify-badge youtube",
                   kindInfo[3] + "本"));
-                row.appendChild(el("span", "hook-type-stats", growth
+                row.appendChild(el("span", "hook-type-stats",
+                  kindInfo[0] === "video" && latestYt.regularCompositionUnverified
+                  ? "通常合計" + fmt(kindInfo[2]) + "回（構成の食い違いのため成長率は未検証）"
+                  : growth
                   ? fmt(growth.first.plays) + "回→" + fmt(growth.last.plays) +
                     "回（" + signedLabel(growth.diff) + "回・" +
                     signedPctLabel(growth.rate) + "／" + growth.days +
@@ -5369,7 +5774,9 @@
                 (ilmwPace ? "（" + ilmwPace + "）" : "") +
                 "（" + ytDeltaText(ilmwVideo, ytEntry(latestYt, ilmwVideo)) + "）。" +
                 "YouTube通常合計は" + fmt(ytVideoTotal) + "回" +
-                (latestYt.regularUnverified
+                (latestYt.regularCompositionUnverified
+                  ? "（構成の食い違いのため増分は未検証）"
+                  : latestYt.regularUnverified
                   ? "（12月28日確認値・据え置き、12月29日の個別値は未検証）"
                   : prevVideoTotal != null
                     ? "（前回から" + signedLabel(ytVideoTotal - prevVideoTotal) + "回）" : "") +
@@ -5397,6 +5804,16 @@
               "I Lived My Way #music19回（合計165回）でした。" +
               "前回確認の通常合計・個別値は12月28日確認値の据え置きだったため、" +
               "通常動画の増分はその据え置き値との比較です。" +
+              "2026年12月31日10:04確認（動画・ショートタブ直接確認）では" +
+              "登録者2人・動画12本で、ショート3本はYokosuka Days #music102回・" +
+              "RX魂 #music44回・I Lived My Way #music20回（合計166回、前回から+1回）、" +
+              "通常9本はRX魂304回・あの日の記憶と62回・UrbanLife55回・" +
+              "Yokosuka days MV short38回・わたしの世界38回・TI SENTO22回・" +
+              "冬の河21回・だれかの17回・I Lived My Way15回（合計572回）でした。" +
+              "前回記録の通常9本（特別になれって83回を含む合計597回）と構成が異なり、" +
+              "特別になれっての通常動画は今回の動画タブに無く、わたしの世界38回が含まれ、" +
+              "冬の河は22回→21回と1回減って見えるため、通常合計の増分は確定値として" +
+              "表示せず未検証として扱います（個別の対応が取れる8本の増分は参考）。" +
               "Sunoのスナップショットと一緒にYouTubeも毎日記録し、" +
               "増分の差で平台の違いを追います。"));
           })();
@@ -5942,7 +6359,7 @@
         // ウィジェット
         var wValue = document.getElementById("w-value");
         wValue.appendChild(document.createTextNode(String(streakDays || doneCount)));
-        wValue.appendChild(el("small", "", streakDays ? "日連続・継続中" : "日目・継続中"));
+        wValue.appendChild(el("small", "", streakDays ? "-day streak・継続中" : "日目・継続中"));
         var wSub = document.getElementById("w-sub");
         wSub.appendChild(document.createTextNode("AB獲得累計 "));
         wSub.appendChild(el("b", "", fmt(totalCredits) + "クレジット"));
