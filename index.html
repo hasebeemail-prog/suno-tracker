@@ -1207,6 +1207,32 @@
           screen: { value: "17-day", unit: " streak",
             sub: "累計tasks 521・12月31日完了" },
           credits: 140
+        },
+        {
+          // 2027年1月1日は朝の声かけに対し09:22に開始を依頼され、
+          // 手動開始で09:22-09:43に20回完了した。
+          month: 1, day: 1, weekday: "金", done: true,
+          main: "計20回完了（09:22-09:43手動開始）",
+          note: "内訳はA 1回、B 2回、neither 17回。18-day streak、累計tasks 541、Gold Record到達。曲・Hookの合計は記録できたが、曲名と数値の対応が既存カタログと一致しなかったため、1月1日の曲別・Hook別数値はトラッカーに入れていない（合計のみ：曲4,084再生／57いいね、Hook3,083再生／47いいね）",
+          badge: "18-day streak",
+          badgeClass: "streak",
+          streakDays: 18,
+          screen: { value: "18-day", unit: " streak",
+            sub: "累計tasks 541・1月1日完了・Gold Record到達" },
+          credits: 140
+        },
+        {
+          // 2027年1月2日は「後で始める」との返答の後、11:00に開始を依頼され、
+          // 11:00-11:34に20回完了した。
+          month: 1, day: 2, weekday: "土", done: true,
+          main: "計20回完了（11:00-11:34手動開始）",
+          note: "内訳はA 10回、B 10回、neither 0回。19-day streak、累計tasks 561、Silver・Gold Record到達、次はPlatinum Record 0/10",
+          badge: "19-day streak",
+          badgeClass: "streak",
+          streakDays: 19,
+          screen: { value: "19-day", unit: " streak",
+            sub: "累計tasks 561・1月2日完了" },
+          credits: 140
         }
       ];
 
@@ -1373,6 +1399,23 @@
           checkedAt: "2026年12月31日 10:01",
           songCredits: 690,
           note: "反映待ち表示なし（683＋反映待ち7が反映済み）"
+        },
+        {
+          checkedAt: "2027年1月1日 完了後",
+          songCredits: 802,
+          pendingCredits: 28,
+          note: "選曲140クレジット（開始前690→完了後802＋反映待ち28、反映後は830見込み）"
+        },
+        {
+          checkedAt: "2027年1月2日 開始前",
+          songCredits: 3280,
+          note: "AB選曲開始前。前回記録802＋反映待ち28（830見込み）から大きく増えているが、理由は未確認（月次付与などの可能性はあるが断定しない）"
+        },
+        {
+          checkedAt: "2027年1月2日 完了後",
+          songCredits: 3413,
+          pendingCredits: 7,
+          note: "選曲140クレジット（開始前3,280→完了後3,413＋反映待ち7、反映後は3,420見込み）"
         }
       ];
 
@@ -2130,6 +2173,61 @@
             "tokubetsu-ni-narette": 3,
             "urbanlife": 5
           }
+        },
+        {
+          // 2027年1月2日11:49確認。プロフィール表示は総再生4.1K（概数）・
+          // 総いいね57・フォロワー8・17曲。全17曲合計は4,098再生／57いいね
+          // （12月31日10:01比 +162再生／+1いいね）。1月1日は合計のみ
+          // （曲4,084再生／57いいね）で曲別対応が未検証のため、曲別増分は
+          // 12月31日からの2日間分として読む。コメントは「特別になれって」
+          // 1件、他16曲は0件。
+          checkedAt: "2027年1月2日 11:49",
+          checkedDate: "2027-01-02",
+          profile: { songs: 17, plays: "4.1K", playsApprox: 4100, likes: 57, followers: 8 },
+          comments: { "tokubetsu-ni-narette": 1 },
+          deltaNote: "年末年始2日間の要点（12月31日10:01→1月2日11:49、相関であり因果は断定しません）：" +
+            "全曲+162回のうち「冬の河」が曲+124回／Hook+124回（Hook投稿2〜3日目）で約8割を占め、" +
+            "「あの日の記憶と」曲+23回／Hook+23回、「前へ進め」曲+5回／Hook+5回、" +
+            "対照「Simulated Horizon」もHookなしで+5回（45→50回）、「RX魂」は曲・Hookとも横ばいです。" +
+            "1月1日合計（曲4,084回）からは+14回で、伸びの大半は12月31日→1月1日に起きています。",
+          plays: {
+            "rx-tamashii": 254,
+            "simulated-horizon": 50,
+            "fuyu-no-kawa": 213,
+            "watashi-no-sekai": 92,
+            "urbanlife-v61-remix": 79,
+            "ano-hi-no-kioku-to-v61-remix": 32,
+            "ti-sento": 64,
+            "i-lived-my-way": 815,
+            "tooi-aosa-no-mukou": 50,
+            "yokosuka-days": 551,
+            "ano-hi-no-kioku-to": 582,
+            "born-to-fade": 56,
+            "tsuuchi-no-shimobe": 32,
+            "mae-e-susume": 385,
+            "dareka-no": 312,
+            "tokubetsu-ni-narette": 132,
+            "urbanlife": 399
+          },
+          likes: {
+            "rx-tamashii": 3,
+            "simulated-horizon": 2,
+            "fuyu-no-kawa": 4,
+            "watashi-no-sekai": 4,
+            "urbanlife-v61-remix": 2,
+            "ano-hi-no-kioku-to-v61-remix": 4,
+            "ti-sento": 2,
+            "i-lived-my-way": 6,
+            "tooi-aosa-no-mukou": 2,
+            "yokosuka-days": 4,
+            "ano-hi-no-kioku-to": 4,
+            "born-to-fade": 2,
+            "tsuuchi-no-shimobe": 2,
+            "mae-e-susume": 4,
+            "dareka-no": 4,
+            "tokubetsu-ni-narette": 3,
+            "urbanlife": 5
+          }
         }
       ];
 
@@ -2592,6 +2690,50 @@
             "urbanlife": { plays: 292, likes: 4, videoType: "live",
               videoDetail: "電車の車窓映像と新宿の街ブラ映像", postedDate: "2026-12-06" }
           }
+        },
+        {
+          // 2027年1月2日11:49確認。全13件合計3,097再生／47いいね
+          // （12月31日比 +157再生／+4いいね）。1月1日は合計のみ
+          // （3,083再生／47いいね）でHook別対応が未検証のため入れていない。
+          checkedAt: "2027年1月2日 11:49",
+          checkedDate: "2027-01-02",
+          source: "プロフィールのHooks一覧（全13件）",
+          hooks: {
+            "fuyu-no-kawa": { plays: 168, likes: 6, videoType: "ai",
+              videoDetail: "全編生成CG",
+              postedDate: "2026-12-30", postedNote: "夜（22:54に報告）",
+              segment: { group: "verse1-a-chorus-100" } },
+            "mae-e-susume": { plays: 315, likes: 3, videoType: "mixed",
+              videoDetail: "混合映像（実写＋生成AIのCG）",
+              postedDate: "2026-12-28", postedNote: "深夜",
+              segment: { group: "verse1-a-chorus-70" } },
+            "rx-tamashii": [
+              { label: "旧フル版", plays: 26, likes: 1, videoType: "mixed",
+                videoDetail: "実写（メーター・排気煙・ライト・ドラレコ）＋生成CG（ロータリー透視）",
+                postedDate: "2026-12-25", postedNote: "23:51ごろ",
+                segment: { group: "full" } },
+              { label: "新Hook・125秒版", plays: 152, likes: 3, videoType: "mixed",
+                videoDetail: "実写（メーター・排気煙・ライト・ドラレコ）＋生成CG（ロータリー透視）",
+                postedDate: "2026-12-27", postedNote: "00:26ごろ再投稿",
+                segment: { group: "chorus-verse2-125" } }
+            ],
+            "watashi-no-sekai": { plays: 30, likes: 1, videoType: "ai", videoDetail: "生成AIのCG", postedDate: "2026-12-19" },
+            "ti-sento": { plays: 24, likes: 1, videoType: "ai", videoDetail: "生成AIのCG", postedDate: "2026-12-19" },
+            "i-lived-my-way": [
+              { label: "旧Hook", plays: 243, likes: 5, videoType: "ai",
+                videoDetail: "生成AIのCG", postedDate: "2026-12-12",
+                segment: { group: "a-b-chorus" } },
+              { label: "新Hook", plays: 482, likes: 5, videoType: "ai",
+                videoDetail: "生成AIのCG", postedDate: "2026-12-25",
+                postedNote: "00:13ごろ", segment: { group: "intro-a-b-chorus" } }
+            ],
+            "yokosuka-days": { plays: 495, likes: 4, videoType: "dashcam", videoDetail: "ドラレコ映像", postedDate: "2026-12-19", postedNote: "朝" },
+            "ano-hi-no-kioku-to": { plays: 537, likes: 6, videoType: "dashcam", videoDetail: "ドラレコ映像", postedDate: "2026-12-03" },
+            "dareka-no": { plays: 267, likes: 6, videoType: "ai", videoDetail: "生成AIのCG", postedDate: "2026-12-06" },
+            "tokubetsu-ni-narette": { plays: 63, likes: 2, videoType: "ai", videoDetail: "生成AIのCG", postedDate: "2026-12-09" },
+            "urbanlife": { plays: 295, likes: 4, videoType: "live",
+              videoDetail: "電車の車窓映像と新宿の街ブラ映像", postedDate: "2026-12-06" }
+          }
         }
       ];
 
@@ -2929,29 +3071,57 @@
             "yt-short-rx-tamashii": 44,
             "yt-short-i-lived-my-way": 20
           }
+        },
+        {
+          // 2027年1月2日11:49確認。登録者2人・動画12本（通常9本＋ショート3本）。
+          // 通常合計639回、ショート合計166回、合計805回。通常9本の構成は
+          // 12月30日確認（合計597回）と同じで、3日間で+42回（うちRX魂+28回）。
+          // 12月31日確認（572回）は構成が異なっていたため増分比較には使わない。
+          // 1月1日は合計485回という報告があったが構成が通常9本319回＋
+          // ショート166回で12月31日・1月2日と一致しないため入れていない。
+          checkedAt: "2027年1月2日 11:49",
+          checkedDate: "2027-01-02",
+          subscribers: 2,
+          videoCount: 12,
+          regularCount: 9,
+          shortCount: 3,
+          regularTotal: 639,
+          shortTotal: 166,
+          plays: {
+            "yt-ti-sento": 24,
+            "yt-urbanlife": 58,
+            "yt-rx-tamashii": 318,
+            "yt-fuyu-no-kawa": 22,
+            "yt-yokosuka-days-mv-short": 40,
+            "yt-dareka-no": 17,
+            "yt-i-lived-my-way": 15,
+            "yt-ano-hi-no-kioku-to": 62,
+            "yt-tokubetsu-ni-narette": 83,
+            "yt-short-i-lived-my-way": 20,
+            "yt-short-rx-tamashii": 44,
+            "yt-short-yokosuka-days": 102
+          }
         }
       ];
 
       // ベル通知の新しいもの。確認のたびに、この一覧を新しいものへ差し替える。
       var NOTIFICATIONS = [
-        // 2026年12月31日10:04確認（既読・削除・リンク操作なし）。
-        // Today 3件に続けて、Yesterday 3件（piano_beat21さんのいいね）を残す。
-        { date: "12月31日確認", time: "約2時間前",
-          text: "AIzumeさんとカノンさんがいいねしました（対象表示なし。既読・削除・リンク操作はしていません）" },
-        { date: "12月31日確認", time: "約7時間前",
-          text: "༄ᴹᴱᵞʀɪɴ࿐さんが曲『わたしの世界』にいいねしました（既読・削除・リンク操作はしていません）" },
-        { date: "12月31日確認", time: "約10時間前",
-          text: "RandoPengu: Catさんが曲『冬の河』にいいねしました（既読・削除・リンク操作はしていません）" },
-        { date: "12月30日", time: "09:13",
-          text: "piano_beat21さんがUrbanLifeにいいねしました（既読・削除はしていません）" },
-        { date: "12月30日", time: "09:13",
-          text: "piano_beat21さんが前へ進めにいいねしました（既読・削除はしていません）" },
-        { date: "12月30日", time: "09:12",
-          text: "piano_beat21さんがあなたのHookにいいねしました（対象Hook名の表示なし。既読・削除はしていません）" },
-        { date: "12月29日", time: "19:15",
-          text: "Tis0626さんがフォローを開始しました（既読・削除はしていません）" },
-        { date: "12月29日", time: "14:03",
-          text: "愛上岡菊さんがあなたのHookにいいねしました（対象Hook名の表示なし。既読・削除はしていません）" }
+        // 2027年1月2日確認で新規通知なし（最新は2日前）。下は1月1日確認分。
+        // 既読・削除・リンク操作なし。
+        { date: "1月1日確認", time: "約15時間前",
+          text: "Deepさんと愛上岡菊さんがあなたのHookにいいねしました（既読・削除・リンク操作はしていません）" },
+        { date: "1月1日確認", time: "約15時間前",
+          text: "Deepさんと愛上岡菊さんがフォローを開始しました（既読・削除・リンク操作はしていません）" },
+        { date: "1月1日確認", time: "約16時間前",
+          text: "Deepさんと愛上岡菊さんがあなたの曲にいいねしました（既読・削除・リンク操作はしていません）" },
+        { date: "1月1日確認", time: "約17時間前",
+          text: "kittynightさんがあなたのHookにいいねしました（既読・削除・リンク操作はしていません）" },
+        { date: "1月1日確認", time: "約18時間前",
+          text: "kittynightさんがフォローを開始しました（既読・削除・リンク操作はしていません）" },
+        { date: "1月1日確認", time: "約19時間前",
+          text: "kittynightさんがあなたの曲にいいねしました（既読・削除・リンク操作はしていません）" },
+        { date: "1月1日確認", time: "前日分",
+          text: "12月31日の日次サマリー：昨日16再生、総再生3,991（既読・削除・リンク操作はしていません）" }
       ];
 
       (function render() {
@@ -2984,6 +3154,7 @@
         heroTitle.appendChild(el("span", "of", "継続中"));
         document.getElementById("hero-sub").textContent =
           "トラッカー記録は12月" + DAYS[0].day + "日〜" +
+          (DAYS[DAYS.length - 1].month ? DAYS[DAYS.length - 1].month + "月" : "12月") +
           DAYS[DAYS.length - 1].day + "日の" + doneCount + "日間です。" +
           (latestDay && latestDay.screen
             ? "Suno表示の最新は" + latestDay.screen.value + latestDay.screen.unit + "で、" + latestDay.screen.sub + "です。"
@@ -3101,7 +3272,7 @@
         }
         stat("", "AB選曲で獲得した累計", fmt(totalCredits) + " ", "クレジット",
           doneDays.length
-            ? "12月" + doneDays[0].day + "日〜" + doneDays[doneDays.length - 1].day + "日・" + doneCount + "日間"
+            ? "12月" + doneDays[0].day + "日〜" + (doneDays[doneDays.length - 1].month ? doneDays[doneDays.length - 1].month + "月" : "12月") + doneDays[doneDays.length - 1].day + "日・" + doneCount + "日間"
             : "");
         if (latestDay && latestDay.screen) {
           stat("", "画面表示", latestDay.screen.value, latestDay.screen.unit, latestDay.screen.sub);
@@ -3117,7 +3288,7 @@
 
           var date = el("div", "date");
           date.appendChild(el("div", "d", String(d.day)));
-          date.appendChild(el("div", "w", "12月・" + d.weekday));
+          date.appendChild(el("div", "w", (d.month ? d.month + "月" : "12月") + "・" + d.weekday));
           item.appendChild(date);
 
           var detail = el("div", "detail");
